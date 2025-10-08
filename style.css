@@ -1,0 +1,182 @@
+.first-container {
+    padding: 13px;
+    /* background-color: grey; */
+    height: 210px;
+    width: 90%;
+}
+body {
+    background-color: rgb(128, 128, 128);
+}
+
+.shop {
+    border: 9px solid red;
+    position: relative;
+    background-color:lightcyan;
+    left: 500px;
+    width: 500px;
+    align-items: center;
+    height: 200px;
+    /* margin: 30px; */
+    margin-bottom: 10px;
+    border-radius: 1rem;
+    box-shadow:  8px 7px 3px violet;
+    /* text-shadow: 5px 4px 6px rgba(128, 0, 128, 0.699); */
+
+}
+
+
+.h2 {
+    text-align: center;
+    font-size: 30px;
+    font-style: italic;
+    /* word-spacing: 5px; */
+    /* padding-top: 10px; */
+    font-weight: bolder;
+}
+.second-container {
+    border: 8px solid green;
+    height: 700px;
+    position: relative;
+}
+
+.adress {
+    position: absolute;
+    margin-bottom: 80px;
+    align-items: center
+}
+
+.adress-box {
+    /* margin-left:20px; */
+    margin:10px;
+    border: 8px solid red;
+    border-radius: 0.9rem;
+    width: 175px;
+    color: brown;
+    position: absolute;
+    text-align: center;
+    height: 270px;
+    background-color: #fff;
+    /* padding: 13px; */
+    box-shadow:8px 7px 3px violet;
+    /* text-shadow: 5px 4px 6px rgba(128, 0, 128, 0.699); */
+}
+
+.adress-empt {
+    width: 190px;
+    left:75%;
+    bottom: 389px;
+    position: absolute;
+    background-color: white;
+    height: 270px;
+    border-radius: 1rem;
+    border: 8px solid red;
+    box-shadow: 8px 7px 3px violet;
+}
+
+
+.information {
+    position: relative;
+    /* margin-bottom: 15px; */
+}
+
+.info {
+    padding: 20px;
+    margin: 10px;
+    border: 8px solid red;
+    border-radius: 1rem;
+    position: absolute;
+    width: 150px;
+    top: 350px;
+    margin-bottom: -35px;
+    height: 270px;
+    color: brown;
+    text-align: center;
+    background-color: #fff;
+    box-shadow:8px 7px 3px violet;
+}
+
+
+.form {
+    position: relative;
+}
+
+.frm-content {
+    left: 75%;
+    width: 190px;
+    height: 285px;
+    top: 380px;
+    text-align: center;
+    background-color: #fff;
+    position: absolute;
+    border: 7px solid red;
+    border-radius: 1rem;
+     box-shadow:8px 7px 3px violet;
+     color: brown;
+}
+input {
+    margin-left: 6px;
+    border-radius: 0.5rem;
+}
+
+.btn {
+    margin-top: 10px;
+    margin-left: 6px;
+}
+.footer {
+    width: 80%;
+    margin: 10px auto;
+    background-color: lightcyan;
+    border: 7px solid blue;
+}
+
+.store {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+
+.fruites {
+    background-color:navajowhite;
+    width: 400px;
+    padding: 0 20px 20px 20px;
+    font-style: italic;
+}
+.h2 {
+    text-align: center;
+}
+
+.veg {
+    background-color: navajowhite;
+    padding: 0 20px 20px 20px;
+    font-style: italic;
+    width: 400px;
+}
+
+
+.others {
+    background-color: navajowhite;
+    font-style: italic;
+    margin: 0 15px 15px 15px;
+    padding-bottom: 4px;
+    text-align: center;
+}
+
+.fix {
+    display: flex;
+    justify-content: center;
+    position: fixed;
+    top:550px;
+    left:460px
+
+}
+
+.ex-offer {
+    background-color: greenyellow;
+    width: 500px;
+    /* height: 100px; */
+    display: flex;
+    border-radius: 1rem;
+    border: 8px solid green;
+    justify-content: space-around;
+    align-items: center;
+}
